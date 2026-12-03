@@ -8,5 +8,5 @@ export function shipmentStatus(id: string): string {
   if (!status) {
     return "Not found.";
   }
-  return `Shipment ${id} is ${status.replace("_", " ")}.`;
+  return `Shipment ${id} is ${status.replaceAll("_", " ")}.`;
 }
